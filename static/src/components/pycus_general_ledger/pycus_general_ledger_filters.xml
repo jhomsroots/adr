@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+    <t t-name="account_dynamic_reports.PycusGeneralLedgerFilters" t-inherit-mode="primary" t-inherit="account_dynamic_reports.PycusFilters">
+        <xpath expr="//div[@name='pycus-filter-sec-2-in-one']" position="inside">
+            <div class="col col-2">
+                <span>Target Moves</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.target_moves.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.target_moves.selectedValue.value,
+                          searchPlaceholder: 'Target Moves',
+                          onSelect: handleTargetMovesSelect,
+                          }"
+                />
+            </div>
+            <div class="col col-2">
+                <span>Display Accounts</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.display_accounts.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.display_accounts.selectedValue.value,
+                          searchPlaceholder: 'Display Accounts',
+                          onSelect: handleDisplayAccountsSelect,
+                          }"
+                />
+            </div>
+
+            <div class="col col-2">
+                <span>Include Initial Balance</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.include_initial_balance.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.include_initial_balance.selectedValue.value,
+                          searchPlaceholder: 'Include Initial Balance',
+                          onSelect: handleInitialBalanceSelect,
+                          }"
+                />
+            </div>
+            
+            <div class="col col-2">
+                <span>Custom rounding</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.custom_rounding.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.custom_rounding.selectedValue.value,
+                          searchPlaceholder: 'Custom Rounding',
+                          onSelect: handleCustomRoundingSelect,
+                          }"
+                />
+            </div>
+
+            <div class="col col-2">
+                <span>Moneda fiscal</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.fiscal_currency.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.fiscal_currency.selectedValue.value,
+                          searchPlaceholder: 'Moneda fiscal',
+                          onSelect: handleFiscalCurrencySelect,
+                          }"
+                />
+            </div>
+
+            <div class="col col-2">
+                <span>Movimientos fiscales confirmados</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.fiscal_moves.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.fiscal_moves.selectedValue.value,
+                          searchPlaceholder: 'Movimientos fiscales confirmados',
+                          onSelect: handleFiscalMovesSelect,
+                          }"
+                />
+            </div>
+        </xpath>
+
+        <xpath expr="//div[@name='pycus-filter-sec-1-in-one']" position="inside">
+            <div class="col col-2">
+                <span>Grupos de cuentas</span>
+            </div>
+            <div class="col col-10">
+                <PycusDropdown
+                    class="'pycus-filter-dropdown'"
+                    tableName="'account.group'"
+                    defaultValues="state.defaultAccountGroupValues"
+                    placeholder="'Search Account Groups...'"
+                    updateToParent.bind="selectedAccountGroups"
+                />
+            </div>
+        </xpath>
+
+        <xpath expr="//div[@name='pycus-filter-sec-2-in-one']" position="inside">
+            <div class="col col-2">
+                <span>Agrupar por Grupo de cuentas</span>
+            </div>
+            <div class="col col-4">
+                <SelectMenu t-props="{choices: state.group_by_groups.choices,
+                          searchable: false,
+                          autoSort: false,
+                          class: 'pycus-filter-dropdown',
+                          togglerClass: 'your-toggler-class',
+                          required: true,
+                          value: state.group_by_groups.selectedValue.value,
+                          searchPlaceholder: 'Agrupar por Grupo de cuentas',
+                          onSelect: onGroupByGroupsChange,
+                          }"
+                />
+            </div>
+        </xpath>
+
+<!--        <xpath expr="//div[@name='pycus-filter-sec-1-in-one']" position="inside">-->
+<!--            <div class="row">-->
+<!--                <div class="col col-2">-->
+<!--                    <span>Companies</span>-->
+<!--                </div>-->
+<!--                <div class="col col-10">-->
+<!--                    <PycusDropdown-->
+<!--                        class="'pycus-filter-dropdown'"-->
+<!--                        tableName="'res.company'"-->
+<!--                        defaultValues="state.defaultCompanyValues"-->
+<!--                        placeholder="'Search Here...'"-->
+<!--                        updateToParent.bind="selectedCompanies"-->
+<!--                    />-->
+<!--                </div>-->
+<!--            </div>-->
+<!--        </xpath>-->
+    </t>
+</odoo>

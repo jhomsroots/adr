@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template xml:space="preserve">
+    <t t-name="account_dynamic_reports.generalLedgerGroupLine" owl="1">
+        <tr class="py-main-tr" style="background-color: #f4f5f7;" t-on-click="toggleGroup">
+            <td colspan="5">
+                <div style="cursor: pointer;">
+                    <i t-att-class="state.expanded ? 'fa fa-caret-down' : 'fa fa-caret-right'"/>
+                    <strong class="ml-2">Grupo: <t t-esc="props.group.group_name"/></strong>
+                </div>
+            </td>
+            <td align="right"><strong><t t-esc="formatFieldMonetary(props.group.debit)"/></strong></td>
+            <td align="right"><strong><t t-esc="formatFieldMonetary(props.group.credit)"/></strong></td>
+            <td align="right"><strong><t t-esc="formatFieldMonetary(props.group.balance)"/></strong></td>
+        </tr>
+        
+        <t t-if="state.expanded">
+            <t t-foreach="props.group.accounts" t-as="line" t-key="line.time_string">
+                <PycusGeneralLedgerLine gl_line="line" filterValues="props.filterValues" activeId="props.activeId"/>
+            </t>
+        </t>
+    </t>
+</template>
