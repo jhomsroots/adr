@@ -1,0 +1,2236 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_dynamic_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-15 20:18+0000\n"
+"PO-Revision-Date: 2025-10-15 20:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#, python-format
+msgid "\"Bucket order must be ascending\""
+msgstr "\"El orden de los buckets debe ser ascendente\""
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "\"Date from\" must be less than or equal to \"Date to\""
+msgstr "\"Fecha desde\" debe ser menor o igual a \"Fecha hasta\""
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_ins_account_financial_report__range_selection
+msgid ""
+"\"From the beginning\" will select all the entries before and on the date "
+"range selected.\"Based on Current Date Range\" will select all the entries "
+"strictly on the date range selected\"Based on Initial Date Range\" will "
+"select only the initial balance for the selected date range"
+msgstr ""
+"\"Desde el inicio\" seleccionará todos los asientos antes y en el rango de fechas seleccionado.\"Basado en el Rango de Fecha Actual\" seleccionará todos los asientos estrictamente en el rango de fechas seleccionado.\"Basado en el Rango de Fecha Inicial\" seleccionará solo el balance inicial para el rango de fechas seleccionado"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_analytic_report
+msgid "'Analytic Report - %s / %s' % (object.date_from, object.date_to)"
+msgstr "'Reporte Analítico - %s / %s' % (object.date_from, object.date_to)"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_financial_report
+msgid "'Financial Report - %s / %s' % (object.date_from, object.date_to)"
+msgstr "'Reporte Financiero - %s / %s' % (object.date_from, object.date_to)"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_general_ledger
+msgid "'General Ledger - %s / %s' % (object.date_from, object.date_to)"
+msgstr "'Libro Mayor - %s / %s' % (object.date_from, object.date_to)"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_partner_ageing
+msgid "'Partner Ageing As on - %s' % (object.as_on_date)"
+msgstr "'Antigüedad de Saldos de Socios al - %s' % (object.as_on_date)"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_partner_ledger
+msgid "'Partner Ledger - %s / %s' % (object.date_from, object.date_to)"
+msgstr "'Libro Mayor de Socios - %s / %s' % (object.date_from, object.date_to)"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,print_report_name:account_dynamic_reports.action_print_trial_balance
+msgid "'Trial Balance - %s / %s' % (object.date_from, object.date_to)"
+msgstr "'Balance de Comprobación - %s / %s' % (object.date_from, object.date_to)"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "*** END OF DOCUMENT ***"
+msgstr "*** FIN DEL DOCUMENTO ***"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__financial_year__april_march
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__financial_year__april_march
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__financial_year__april_march
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__financial_year__april_march
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__financial_year__april_march
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__financial_year__april_march
+msgid "1 April to 31 March"
+msgstr "1 de Abril al 31 de Marzo"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__financial_year__january_december
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__financial_year__january_december
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__financial_year__january_december
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__financial_year__january_december
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__financial_year__january_december
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__financial_year__january_december
+msgid "1 Jan to 31 Dec"
+msgstr "1 de Enero al 31 de Diciembre"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__financial_year__july_june
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__financial_year__july_june
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__financial_year__july_june
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__financial_year__july_june
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__financial_year__july_june
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__financial_year__july_june
+msgid "1 july to 30 June"
+msgstr "1 de Julio al 30 de Junio"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+msgid ": Analytic Report"
+msgstr ": Reporte Analítico"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+msgid ": General ledger"
+msgstr ": Libro Mayor"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+msgid ": Partner Ageing"
+msgstr ": Antigüedad de Saldos de Socios"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+msgid ": Partner ledger"
+msgstr ": Libro Mayor de Socios"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid ": Trial Balance"
+msgstr ": Balance de Comprobación"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+msgid "<span>Ending Balance</span>"
+msgstr "<span>Balance Final</span>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+msgid "<span>Initial Balance</span>"
+msgstr "<span>Balance Inicial</span>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Account Tags</strong>"
+msgstr "<strong>Etiquetas de Cuenta</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Accounts</strong>"
+msgstr "<strong>Cuentas</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+msgid "<strong>As on Date:</strong>"
+msgstr "<strong>Al:</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_report_financial
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Date From</strong>"
+msgstr "<strong>Fecha Desde</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_report_financial
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Date To</strong>"
+msgstr "<strong>Fecha Hasta</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Display Account</strong>"
+msgstr "<strong>Mostrar Cuenta</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+msgid "<strong>Display Partners</strong>"
+msgstr "<strong>Mostrar Socios</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_report_financial
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Journals</strong>"
+msgstr "<strong>Diarios</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+msgid "<strong>Partner tags</strong>"
+msgstr "<strong>Etiquetas de Socio</strong>"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "<strong>Partners</strong>"
+msgstr "<strong>Socios</strong>"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_assets0
+msgid "ASSETS"
+msgstr "ACTIVOS"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model,name:account_dynamic_reports.model_account_account
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Account"
+msgstr "Cuenta"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_account_account_type
+msgid "Account Account Type"
+msgstr "Tipo de Cuenta Contable"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_line.js:0
+#, python-format
+msgid "Account Analytic Lines"
+msgstr "Líneas Analíticas de Cuenta"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_line.js:0
+#, python-format
+msgid "Account Move Lines"
+msgstr "Líneas de Asiento Contable"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_account_financial_report
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__children_ids
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_form
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_search
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_list
+msgid "Account Report"
+msgstr "Reporte de Cuenta"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__account_report_id
+msgid "Account Reports"
+msgstr "Reportes de Cuenta"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__account_tag_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__account_tag_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__account_tag_ids
+#, python-format
+msgid "Account Tags"
+msgstr "Etiquetas de Cuenta"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__account_type
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__type__account_type
+#, python-format
+msgid "Account Type"
+msgstr "Tipo de Cuenta"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__account_type_ids
+msgid "Account Types"
+msgstr "Tipos de Cuenta"
+
+#. module: account_dynamic_reports
+#: model:ir.ui.menu,name:account_dynamic_reports.account_reports_ins_wiz
+msgid "Accounting Reports"
+msgstr "Reportes Contables"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__account_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__account_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__account_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__account_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__account_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__account_ids
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__type__accounts
+#, python-format
+msgid "Accounts"
+msgstr "Cuentas"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#, python-format
+msgid "Ageing Buckets"
+msgstr "Buckets de Antigüedad"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__display_accounts__all
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__display_accounts__all
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__display_accounts__all
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_report_financial
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+msgid "All"
+msgstr "Todos"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__target_move__all
+msgid "All Entries"
+msgstr "Todos los Asientos"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__target_move__posted
+msgid "All Posted Entries"
+msgstr "Todos los Asientos Publicados"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__target_moves__all_entries
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__target_moves__all_entries
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__target_moves__all_entries
+msgid "All entries"
+msgstr "Todos los asientos"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#, python-format
+msgid "Amount"
+msgstr "Monto"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Amount Currency"
+msgstr "Monto en Moneda"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__analytic_ids
+msgid "Analytic Account"
+msgstr "Cuenta Analítica"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__analytic_ids
+#, python-format
+msgid "Analytic Accounts"
+msgstr "Cuentas Analíticas"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.js:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_analytic_report_wizard
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_analytic_report
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_analytic_wiz
+#, python-format
+msgid "Analytic Report"
+msgstr "Reporte Analítico"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__account_type__any
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__reconciled__any
+msgid "Any"
+msgstr "Cualquiera"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "Apply"
+msgstr "Aplicar"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#, python-format
+msgid "As On Date"
+msgstr "Al"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#, python-format
+msgid "As on Date"
+msgstr "Al"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__as_on_date
+msgid "As on date"
+msgstr "Al"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__0
+msgid "Automatic formatting"
+msgstr "Formato automático"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_balancesheet0
+msgid "BALANCE SHEET"
+msgstr "BALANCE GENERAL"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Balance"
+msgstr "Balance"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_balance_sheet_report
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_cash_flow_report
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_bs_wiz
+msgid "Balance Sheet"
+msgstr "Balance General"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_bs_report
+msgid "Balance Sheet Report"
+msgstr "Reporte de Balance General"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_liquidity
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_cash
+msgid "Bank and Cash"
+msgstr "Banco y Efectivo"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_bank_cash_account_type
+msgid "Bank and Cash Accounts"
+msgstr "Cuentas de Banco y Efectivo"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__range_selection__current_date_range
+msgid "Based on Current Date Range"
+msgstr "Basado en el Rango de Fecha Actual"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__range_selection__initial_date_range
+msgid "Based on Initial Date Range"
+msgstr "Basado en el Rango de Fecha Inicial"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__bucket_1
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__bucket_1
+msgid "Bucket 1"
+msgstr "Bucket 1"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__bucket_2
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__bucket_2
+msgid "Bucket 2"
+msgstr "Bucket 2"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__bucket_3
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__bucket_3
+msgid "Bucket 3"
+msgstr "Bucket 3"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__bucket_4
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__bucket_4
+msgid "Bucket 4"
+msgstr "Bucket 4"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__bucket_5
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__bucket_5
+msgid "Bucket 5"
+msgstr "Bucket 5"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_analytic_report_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_general_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ageing_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_trial_balance_wizard
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_cashflow0
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_cash_report
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_cash_wiz
+msgid "Cash Flow"
+msgstr "Flujo de Caja"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account__cash_flow_category
+msgid "Cash Flow type"
+msgstr "Tipo de Flujo de Caja"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_financial_cash_in
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_investing_cash_in
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_operation_cash_in
+msgid "Cash In"
+msgstr "Entrada de Caja"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_financial_cash_out
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_investing_cash_out
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_operation_cash_out
+msgid "Cash Out"
+msgstr "Salida de Caja"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__label_filter
+msgid "Column Label"
+msgstr "Etiqueta de Columna"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#, python-format
+msgid "Communication"
+msgstr "Comunicación"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_res_company
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__company_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__company_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__company_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__company_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__company_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_filters.xml:0
+#, python-format
+msgid "Compare Date From"
+msgstr "Comparar Fecha Desde"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_filters.xml:0
+#, python-format
+msgid "Compare Date Range"
+msgstr "Comparar Rango de Fechas"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_filters.xml:0
+#, python-format
+msgid "Compare Date To"
+msgstr "Comparar Fecha Hasta"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+msgid "Comparison"
+msgstr "Comparación"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__comparison_date_from
+msgid "Comparison Date From"
+msgstr "Comparación Fecha Desde"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__comparison_date_to
+msgid "Comparison Date To"
+msgstr "Comparación Fecha Hasta"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "Comparison Date from"
+msgstr "Comparación Fecha desde"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "Comparison Date to"
+msgstr "Comparación Fecha hasta"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_direct_costs
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_cost_of_revenue0
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__expense_direct_cost
+msgid "Cost of Revenue"
+msgstr "Costo de Ventas"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__create_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__create_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+#, python-format
+msgid "Credit"
+msgstr "Crédito"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_credit_card
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__liability_credit_card
+msgid "Credit Card"
+msgstr "Tarjeta de Crédito"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_res_currency
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__currency_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__currency_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__currency_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__currency_id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__currency_id
+msgid "Currency"
+msgstr "Moneda"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_allocated_earnings0
+msgid "Current Allocated Earnings"
+msgstr "Ganancias Asignadas Actuales"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_current_assets
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_assets_account_type
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_assets_view
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_current
+msgid "Current Assets"
+msgstr "Activos Corrientes"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_earnings0
+msgid "Current Earnings"
+msgstr "Ganancias Actuales"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_current_liabilities
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_liabilities_account_type
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_liabilities_view
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__liability_current
+msgid "Current Liabilities"
+msgstr "Pasivos Corrientes"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_current_unallocated_earnings0
+msgid "Current Unallocated Earnings"
+msgstr "Ganancias No Asignadas Actuales"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_unaffected_earnings
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__equity_unaffected
+msgid "Current Year Earnings"
+msgstr "Ganancias del Año Actual"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__range_selection
+msgid "Custom Date Range"
+msgstr "Rango de Fechas Personalizado"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__partner_type__customer
+msgid "Customer Only"
+msgstr "Solo Clientes"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__filter_cmp__filter_date
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__sort_accounts_by__date
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#, python-format
+msgid "Date"
+msgstr "Fecha"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#, python-format
+msgid "Date From"
+msgstr "Fecha Desde"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__comparison_date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__comparison_date_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__date_range
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+#, python-format
+msgid "Date Range"
+msgstr "Rango de Fechas"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#, python-format
+msgid "Date To"
+msgstr "Fecha Hasta"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "Date from"
+msgstr "Fecha desde"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "Date to"
+msgstr "Fecha hasta"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+#, python-format
+msgid "Debit"
+msgstr "Débito"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__date_range
+msgid "Default Date Range"
+msgstr "Rango de Fechas por Defecto"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_depreciation
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_expense_depreciation
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__expense_depreciation
+msgid "Depreciation"
+msgstr "Depreciación"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+msgid "Discard"
+msgstr "Descartar"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_filters.xml:0
+#, python-format
+msgid "Display Accounts"
+msgstr "Mostrar Cuentas"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__debit_credit
+msgid "Display Debit/Credit Columns"
+msgstr "Mostrar Columnas Débito/Crédito"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__display_name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__display_name
+msgid "Display Name"
+msgstr "Nombre a Mostrar"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__display_accounts
+#, python-format
+msgid "Display Partners"
+msgstr "Mostrar Socios"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__display_accounts
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__display_accounts
+#, python-format
+msgid "Display accounts"
+msgstr "Mostrar cuentas"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__display_detail__detail_flat
+msgid "Display children flat"
+msgstr "Mostrar hijos en plano"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__display_detail__detail_with_hierarchy
+msgid "Display children with hierarchy"
+msgstr "Mostrar hijos con jerarquía"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__display_detail
+msgid "Display details"
+msgstr "Mostrar detalles"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__filedata
+msgid "Download file"
+msgstr "Descargar archivo"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Due Date"
+msgstr "Fecha de Vencimiento"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_res_company_form
+msgid "Dynamic Reports"
+msgstr "Reportes Dinámicos"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_equitysum0
+msgid "EQUITY"
+msgstr "PATRIMONIO"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__enable_filter
+msgid "Enable Comparison"
+msgstr "Habilitar Comparación"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__comparison_date_to
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__date_to
+msgid "End Date"
+msgstr "Fecha Final"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__date_to
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__date_to
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__date_to
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__date_to
+msgid "End date"
+msgstr "Fecha final"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+#, python-format
+msgid "Ending Balance"
+msgstr "Balance Final"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.xml:0
+#, python-format
+msgid "Entry"
+msgstr "Asiento"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#, python-format
+msgid "Entry #"
+msgstr "Asiento #"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_equity
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__equity
+msgid "Equity"
+msgstr "Patrimonio"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_analytic_report_xlsx
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_financial_report_xlsx
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_general_ledger_xlsx
+msgid "Excel"
+msgstr "Excel"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_currency__excel_format
+msgid "Excel format"
+msgstr "Formato Excel"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_expenses
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_expense0
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_expense_all
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__expense
+msgid "Expenses"
+msgstr "Gastos"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__filename
+msgid "Filename"
+msgstr "Nombre de archivo"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__filter_cmp
+msgid "Filter by"
+msgstr "Filtrar por"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "Filters"
+msgstr "Filtros"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_ins_report_financial
+msgid "Financial Report"
+msgstr "Reporte Financiero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__style_overwrite
+msgid "Financial Report Style"
+msgstr "Estilo de Reporte Financiero"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_account_financial_report_list
+#: model:ir.model,name:account_dynamic_reports.model_ins_financial_report
+#: model:ir.ui.menu,name:account_dynamic_reports.ins_account_financial_report
+msgid "Financial Reports"
+msgstr "Reportes Financieros"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__financial_year
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__financial_year
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__financial_year
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__financial_year
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__financial_year
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__financial_year
+msgid "Financial Year"
+msgstr "Año Fiscal"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_financing_activities0
+msgid "Financing Activities"
+msgstr "Actividades de Financiamiento"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_fixed_assets
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_fixed
+msgid "Fixed Assets"
+msgstr "Activos Fijos"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_ins_account_financial_report__sign
+msgid ""
+"For accounts that are typically more debited than credited and that you "
+"would like to print as negative amounts in your reports, you should reverse "
+"the sign of the balance; e.g.: Expense account. The same applies for "
+"accounts that are typically more credited than debited and that you would "
+"like to print as positive amounts in your reports; e.g.: Income account."
+msgstr ""
+"Para cuentas que típicamente tienen más débitos que créditos y que desea "
+"imprimir como montos negativos en sus reportes, debe invertir el signo del "
+"balance; ej.: Cuenta de gastos. Lo mismo aplica para cuentas que típicamente"
+" tienen más créditos que débitos y que desea imprimir como montos positivos "
+"en sus reportes; ej.: Cuenta de ingresos."
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__view_format
+msgid "Format"
+msgstr "Formato"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__range_selection__from_the_beginning
+msgid "From the Beginning"
+msgstr "Desde el Inicio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_general_ledger_wizard
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_gl_wiz
+#, python-format
+msgid "General Ledger"
+msgstr "Libro Mayor"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_gl_report
+msgid "General Ledger Report"
+msgstr "Reporte de Libro Mayor"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_gross_profit0
+msgid "Gross Profit"
+msgstr "Utilidad Bruta"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_search
+msgid "Group By"
+msgstr "Agrupar Por"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_ins_financial_report__debit_credit
+msgid ""
+"Help to identify debit and credit with balance line for better "
+"understanding."
+msgstr "Ayuda a identificar débito y crédito con línea de balance para mejor comprensión."
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__hide_zero_balance
+#, python-format
+msgid "Hide Zero Balance"
+msgstr "Ocultar Balance Cero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__view_format__horizontal
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__id
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_trial_balance_wizard
+msgid ""
+"If checked the accounts will act strict to the date range"
+"                                     else it will consider initial balance "
+"to account"
+msgstr "Si está marcado, las cuentas actuarán estrictamente al rango de fechas, de lo contrario considerará el balance inicial de la cuenta"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__include_details
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__include_details
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__include_details
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__include_details
+#, python-format
+msgid "Include Details"
+msgstr "Incluir Detalles"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__include_initial_balance
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__initial_balance
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__include_initial_balance
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__initial_balance
+#, python-format
+msgid "Include Initial Balance"
+msgstr "Incluir Balance Inicial"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_revenue
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_income0
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__income
+msgid "Income"
+msgstr "Ingresos"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.trial_balance
+#, python-format
+msgid "Initial Balance"
+msgstr "Balance Inicial"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_investing_activities0
+msgid "Investing Activities"
+msgstr "Actividades de Inversión"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Invoice Date"
+msgstr "Fecha de Factura"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_general_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ledger_wizard
+msgid "It will show detailed lines in reports"
+msgstr "Mostrará líneas detalladas en los reportes"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__5
+msgid "Italic Text (smaller)"
+msgstr "Texto en Cursiva (más pequeño)"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Journal"
+msgstr "Diario"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.js:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_line.js:0
+#, python-format
+msgid "Journal Entry"
+msgstr "Asiento Contable"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_line.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_line.xml:0
+#, python-format
+msgid "Journal Items"
+msgstr "Partidas de Diario"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__sort_accounts_by__journal
+msgid "Journal and Partner"
+msgstr "Diario y Socio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report_filters.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__journal_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__journal_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__journal_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__journal_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__journal_ids
+#, python-format
+msgid "Journals"
+msgstr "Diarios"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_liabilitysum0
+msgid "LIABILITIES"
+msgstr "PASIVOS"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__last_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__last_financial_year
+msgid "Last Financial Year"
+msgstr "Último Año Fiscal"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__last_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__last_month
+msgid "Last Month"
+msgstr "Mes Pasado"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__last_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__last_quarter
+msgid "Last Quarter"
+msgstr "Trimestre Pasado"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__write_uid
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__write_uid
+msgid "Last Updated by"
+msgstr "Última Actualización por"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_common_xlsx_out__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__write_date
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__write_date
+msgid "Last Updated on"
+msgstr "Última Actualización en"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__last_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__last_week
+msgid "Last Week"
+msgstr "Semana Pasada"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__level
+msgid "Level"
+msgstr "Nivel"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "Loading..."
+msgstr "Cargando..."
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__1
+msgid "Main Title 1 (bold, underlined)"
+msgstr "Título Principal 1 (negrita, subrayado)"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+#, python-format
+msgid "Matching"
+msgstr "Conciliación"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#, python-format
+msgid "Move"
+msgstr "Asiento"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ledger
+msgid "Move #"
+msgstr "Asiento #"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#, python-format
+msgid "Move#"
+msgstr "Asiento#"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__include_initial_balance__no
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__include_initial_balance__no
+msgid "NO"
+msgstr "NO"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__name
+#, python-format
+msgid "Name"
+msgstr "Nombre"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_profitandloss0
+msgid "Net Profit"
+msgstr "Utilidad Neta"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__include_details__no
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__hide_zero_balance__no
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__include_details__no
+msgid "No"
+msgstr "No"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__filter_cmp__filter_no
+msgid "No Filters"
+msgstr "Sin Filtros"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_report_financial
+#, python-format
+msgid "No data found!!!"
+msgstr "¡No se encontraron datos!"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__display_detail__no_detail
+msgid "No detail"
+msgstr "Sin detalle"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "No matching data found!!!"
+msgstr "¡No se encontraron datos que coincidan!"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_non_current_assets
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_non_current
+msgid "Non-current Assets"
+msgstr "Activos No Corrientes"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_non_current_liabilities
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__liability_non_current
+msgid "Non-current Liabilities"
+msgstr "Pasivos No Corrientes"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__4
+msgid "Normal Text"
+msgstr "Texto Normal"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_off_sheet
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__off_balance
+msgid "Off-Balance Sheet"
+msgstr "Fuera de Balance"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_operating_income0
+msgid "Operating Income"
+msgstr "Ingresos de Operación"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_operations0
+msgid "Operations"
+msgstr "Operaciones"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_other_income
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_other_income0
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__income_other
+msgid "Other Income"
+msgstr "Otros Ingresos"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_analytic_report_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_general_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ageing_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_trial_balance_wizard
+msgid "PDF"
+msgstr "PDF"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__parent_id
+msgid "Parent"
+msgstr "Padre"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_search
+msgid "Parent Report"
+msgstr "Reporte Padre"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__partner_ids
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.general_ledger
+#, python-format
+msgid "Partner"
+msgstr "Socio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_partner_ageing_wizard
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_pa_wiz
+#, python-format
+msgid "Partner Ageing"
+msgstr "Antigüedad de Saldos de Socios"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_pa_report
+msgid "Partner Ageing Report"
+msgstr "Reporte de Antigüedad de Saldos de Socios"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_partner_ledger_wizard
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_plg_wiz
+#, python-format
+msgid "Partner Ledger"
+msgstr "Libro Mayor de Socios"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_plg_report
+msgid "Partner Ledger Report"
+msgstr "Reporte de Libro Mayor de Socios"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__partner_category_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__partner_category_ids
+msgid "Partner Tag"
+msgstr "Etiqueta de Socio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#, python-format
+msgid "Partner Tags"
+msgstr "Etiquetas de Socio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__partner_type
+#, python-format
+msgid "Partner Type"
+msgstr "Tipo de Socio"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_filters/pycus_filters.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__partner_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__partner_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__partner_ids
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__partner_ids
+#, python-format
+msgid "Partners"
+msgstr "Socios"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_payable
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__liability_payable
+msgid "Payable"
+msgstr "Por Pagar"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__report_type__liability_payable
+msgid "Payable Accounts Only"
+msgstr "Solo Cuentas por Pagar"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__account_type__liability_payable
+msgid "Payable only"
+msgstr "Solo por pagar"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_payables_account_type
+msgid "Payables"
+msgstr "Cuentas por Pagar"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "Pdf"
+msgstr "Pdf"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report_filters.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__plan_ids
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#, python-format
+msgid "Plan"
+msgstr "Plan"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/financial_report.py:0
+#, python-format
+msgid "Please choose \"Custom Date Range\" for the report head %s"
+msgstr "Por favor elija \"Rango de Fechas Personalizado\" para el encabezado del reporte %s"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_fixed_assets_account_type
+msgid "Plus Fixed Assets"
+msgstr "Más Activos Fijos"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_non_current_assets_account_type
+msgid "Plus Non Current Assets"
+msgstr "Más Activos No Corrientes"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_non_current_liabilities_account_type
+msgid "Plus Non Current Liabilities"
+msgstr "Más Pasivos No Corrientes"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__target_moves__posted_only
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__target_moves__posted_only
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__target_moves__posted_only
+msgid "Posted Only"
+msgstr "Solo Publicados"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_pre_payments_account_type
+msgid "Pre-payments"
+msgstr "Pagos Anticipados"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_prepayments
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_prepayments
+msgid "Prepayments"
+msgstr "Pagos Anticipados"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__sign__1
+msgid "Preserve balance sign"
+msgstr "Preservar signo del balance"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_previous_unallocated_earnings0
+msgid "Previous Unallocated Earnings"
+msgstr "Ganancias No Asignadas Previas"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_partner_ageing
+msgid "Print Ageing"
+msgstr "Imprimir Antigüedad"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_analytic_report
+msgid "Print Analytic Report"
+msgstr "Imprimir Reporte Analítico"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_financial_report
+msgid "Print Financial"
+msgstr "Imprimir Financiero"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_general_ledger
+msgid "Print GL"
+msgstr "Imprimir Libro Mayor"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_partner_ledger
+msgid "Print Partner Ledger"
+msgstr "Imprimir Libro Mayor de Socios"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.report,name:account_dynamic_reports.action_print_trial_balance
+msgid "Print TB"
+msgstr "Imprimir Balance de Comprobación"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/wizard/analytic_report.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.analytic_report
+#, python-format
+msgid "Product"
+msgstr "Producto"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_profit_and_loss_report
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_pl_report
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_pl_wiz
+#, python-format
+msgid "Profit and Loss"
+msgstr "Pérdidas y Ganancias"
+
+#. module: account_dynamic_reports
+#: model:account.account.type,name:account_dynamic_reports.data_account_type_receivable
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__account_account_type__type__asset_receivable
+msgid "Receivable"
+msgstr "Por Cobrar"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__report_type__asset_receivable
+msgid "Receivable Accounts Only"
+msgstr "Solo Cuentas por Cobrar"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__account_type__asset_receivable
+msgid "Receivable Only"
+msgstr "Solo por cobrar"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_receivables_account_type
+msgid "Receivables"
+msgstr "Cuentas por Cobrar"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__reconciled
+msgid "Reconcile Type"
+msgstr "Tipo de Conciliación"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#, python-format
+msgid "Reconciled"
+msgstr "Conciliado"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__reconciled__reconciled
+msgid "Reconciled Only"
+msgstr "Solo Conciliados"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_form
+msgid "Report"
+msgstr "Reporte"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__name
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__report_name
+msgid "Report Name"
+msgstr "Nombre del Reporte"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_filters.xml:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.view_ins_account_financial_report_search
+#, python-format
+msgid "Report Type"
+msgstr "Tipo de Reporte"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__account_report_id
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__type__account_report
+msgid "Report Value"
+msgstr "Valor del Reporte"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_retained_earnings0
+msgid "Retained Earnings"
+msgstr "Ganancias Retenidas"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__sign__-1
+msgid "Reverse balance sign"
+msgstr "Invertir signo del balance"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__show_hierarchy
+msgid "Show hierarchy"
+msgstr "Mostrar jerarquía"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__sign
+msgid "Sign on Reports"
+msgstr "Signo en Reportes"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__6
+msgid "Smallest Text"
+msgstr "Texto Más Pequeño"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__sort_accounts_by
+msgid "Sort By"
+msgstr "Ordenar Por"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__comparison_date_from
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__date_from
+msgid "Start Date"
+msgstr "Fecha de Inicio"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_analytic_report__date_from
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__date_from
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__date_from
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__date_from
+msgid "Start date"
+msgstr "Fecha de inicio"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__strict_range
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__strict_range
+msgid "Strict Range"
+msgstr "Rango Estricto"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__partner_type__supplier
+msgid "Supplier Only"
+msgstr "Solo Proveedores"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger_filters.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance_filters.xml:0
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_financial_report__target_move
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_general_ledger__target_moves
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__target_moves
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_trial_balance__target_moves
+#, python-format
+msgid "Target Moves"
+msgstr "Movimientos Objetivo"
+
+#. module: account_dynamic_reports
+#. odoo-python
+#: code:addons/account_dynamic_reports/wizard/general_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/partner_ledger.py:0
+#: code:addons/account_dynamic_reports/wizard/trial_balance.py:0
+#, python-format
+msgid "Target moves"
+msgstr "Movimientos objetivo"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_account_account_type__type
+msgid ""
+"These types are defined according to your country. The type contains more "
+"information about the account and its specificities."
+msgstr "Estos tipos están definidos de acuerdo a su país. El tipo contiene más información sobre la cuenta y sus especificidades."
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__this_month
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__this_month
+msgid "This Month"
+msgstr "Este Mes"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__this_quarter
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__this_quarter
+msgid "This Quarter"
+msgstr "Este Trimestre"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__this_week
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__this_week
+msgid "This Week"
+msgstr "Esta Semana"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__this_financial_year
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__this_financial_year
+msgid "This financial Year"
+msgstr "Este Año Fiscal"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_ins_financial_report__label_filter
+msgid ""
+"This label will be displayed on report to show the balance computed for the "
+"given comparison filter."
+msgstr "Esta etiqueta se mostrará en el reporte para mostrar el balance calculado para el filtro de comparación dado."
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__2
+msgid "Title 2 (bold)"
+msgstr "Título 2 (negrita)"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__style_overwrite__3
+msgid "Title 3 (bold, smaller)"
+msgstr "Título 3 (negrita, más pequeño)"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__today
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__today
+msgid "Today"
+msgstr "Hoy"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report_line.xml:0
+#: code:addons/account_dynamic_reports/wizard/partner_ageing.py:0
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.partner_ageing
+#, python-format
+msgid "Total"
+msgstr "Total"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#: model:ir.actions.act_window,name:account_dynamic_reports.action_ins_trial_balance_wizard
+#: model:ir.ui.menu,name:account_dynamic_reports.account_report_tb_wiz
+#, python-format
+msgid "Trial Balance"
+msgstr "Balance de Comprobación"
+
+#. module: account_dynamic_reports
+#: model:ir.actions.client,name:account_dynamic_reports.action_dynamic_allinone_tb_report
+msgid "Trial Balance Report"
+msgstr "Reporte de Balance de Comprobación"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_account_account_type__type
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_account_financial_report__type
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ageing__report_type
+msgid "Type"
+msgstr "Tipo"
+
+#. module: account_dynamic_reports
+#: model:ins.account.financial.report,name:account_dynamic_reports.ins_account_financial_report_unallocated_earnings0
+msgid "Unallocated Earnings"
+msgstr "Ganancias No Asignadas"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__reconciled__unreconciled
+msgid "Unreconciled Only"
+msgstr "Solo No Conciliados"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_res_company__strict_range
+msgid "Use Strict Range"
+msgstr "Usar Rango Estricto"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_res_company__strict_range
+msgid "Use this if you want to show TB with retained earnings section"
+msgstr "Use esto si desea mostrar el Balance de Comprobación con la sección de ganancias retenidas"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_analytic_report_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_general_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ageing_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_trial_balance_wizard
+msgid "VIEW"
+msgstr "VER"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__view_format__vertical
+msgid "Vertical"
+msgstr "Vertical"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_account_financial_report__type__sum
+msgid "View"
+msgstr "Ver"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__balance_greater_than_zero
+msgid "With balance greater than zero"
+msgstr "Con balance mayor a cero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,field_description:account_dynamic_reports.field_ins_partner_ledger__balance_less_than_zero
+msgid "With balance less than zero"
+msgstr "Con balance menor a cero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__display_accounts__balance_not_zero
+msgid "With balance not equal to zero"
+msgstr "Con balance diferente de cero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__display_accounts__balance_not_zero
+msgid "With balance not zero"
+msgstr "Con balance no cero"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__display_accounts__with_transaction
+msgid "With transaction"
+msgstr "Con transacción"
+
+#. module: account_dynamic_reports
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_analytic_report_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_financial_report_wiz_modified
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_general_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ageing_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_partner_ledger_wizard
+#: model_terms:ir.ui.view,arch_db:account_dynamic_reports.ins_trial_balance_wizard
+msgid "XLSX"
+msgstr "XLSX"
+
+#. module: account_dynamic_reports
+#. odoo-javascript
+#: code:addons/account_dynamic_reports/static/src/components/pycus_ageing_report/pycus_ageing_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_analytic_report/pycus_analytic_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_financial_report/pycus_financial_report.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_general_ledger/pycus_general_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_partner_ledger/pycus_partner_ledger.xml:0
+#: code:addons/account_dynamic_reports/static/src/components/pycus_trial_balance/pycus_trial_balance.xml:0
+#, python-format
+msgid "Xlsx"
+msgstr "Xlsx"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__include_details__yes
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__hide_zero_balance__yes
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__include_initial_balance__yes
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ageing__include_details__yes
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__include_initial_balance__yes
+msgid "Yes"
+msgstr "Sí"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_analytic_report__date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__comparison_date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_financial_report__date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_general_ledger__date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_partner_ledger__date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__comparison_date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__ins_trial_balance__date_range__yesterday
+#: model:ir.model.fields.selection,name:account_dynamic_reports.selection__res_company__date_range__yesterday
+msgid "Yesterday"
+msgstr "Ayer"
+
+#. module: account_dynamic_reports
+#: model:ir.model.fields,help:account_dynamic_reports.field_ins_account_financial_report__style_overwrite
+msgid ""
+"You can set up here the format you want this record to be displayed. If you "
+"leave the automatic formatting, it will be computed based on the financial "
+"reports hierarchy (auto-computed field 'level')."
+msgstr "Puede configurar aquí el formato que desea que se muestre para este registro. Si deja el formato automático, se calculará basado en la jerarquía de reportes financieros (campo auto-calculado 'nivel')."
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_common_xlsx_out
+msgid "common.xlsx.out"
+msgstr "common.xlsx.out"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_analytic_report
+msgid "ins.analytic.report"
+msgstr "ins.analytic.report"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_general_ledger
+msgid "ins.general.ledger"
+msgstr "ins.general.ledger"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_partner_ageing
+msgid "ins.partner.ageing"
+msgstr "ins.partner.ageing"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_partner_ledger
+msgid "ins.partner.ledger"
+msgstr "ins.partner.ledger"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_ins_trial_balance
+msgid "ins.trial.balance"
+msgstr "ins.trial.balance"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_analytic_report
+msgid "report.account_dynamic_reports.analytic_report"
+msgstr "report.account_dynamic_reports.analytic_report"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_general_ledger
+msgid "report.account_dynamic_reports.general_ledger"
+msgstr "report.account_dynamic_reports.general_ledger"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_partner_ageing
+msgid "report.account_dynamic_reports.partner_ageing"
+msgstr "report.account_dynamic_reports.partner_ageing"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_partner_ledger
+msgid "report.account_dynamic_reports.partner_ledger"
+msgstr "report.account_dynamic_reports.partner_ledger"
+
+#. module: account_dynamic_reports
+#: model:ir.model,name:account_dynamic_reports.model_report_account_dynamic_reports_trial_balance
+msgid "report.account_dynamic_reports.trial_balance"
+msgstr "report.account_dynamic_reports.trial_balance"
